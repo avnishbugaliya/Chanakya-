@@ -1,0 +1,6 @@
+{
+  "name": "Chanakya",
+  "description": "CHANAKYA — Personal Intelligence System powered by XTRAY: offline-first Hinglish/Hindi/English autonomous Android voice agent, device operator, Termux bridge, and JEE Focus Mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Chanakya</string>
+    <string name="brand_subtitle">POWERED BY XTRAY</string>
+    <string name="accessibility_service_description">Enables Chanakya to read visible screen context on request, perform voice-guided taps and scrolls, and enforce your configured JEE Focus Reels/Shorts and adult-content guardrails.</string>
+    <string name="voice_service_channel_name">Chanakya Voice Listener</string>
+    <string name="voice_service_channel_desc">Persistent offline wake-word, speech recognition, and focus shield status.</string>
+    <string name="focus_channel_name">JEE Focus Mentor</string>
+    <string name="focus_channel_desc">Study session timers, revision reminders, and distraction alerts.</string>
+</resources>
